@@ -1,2 +1,7 @@
 jupyterlab==4.6.6
 ipykernel==7.4.0
+numpy==2.2.6
+Pillow==12.2.0
+matplotlib==3.10.8
+pandas==2.3.3
+scipy==1.16.3
