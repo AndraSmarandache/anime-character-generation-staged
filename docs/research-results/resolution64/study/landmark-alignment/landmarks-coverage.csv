@@ -1,0 +1,4 @@
+split,size,sum
+test,1685,1653
+train,13647,13473
+val,1697,1660

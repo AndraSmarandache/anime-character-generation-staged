@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,48,0.04912929609417915,12,0.06603892147541046
+Autoguidance w=1.5,64,55,0.05185453221201897,6,0.08509070426225662
+Rescaled guide φ=0.7,64,58,0.04715360328555107,5,0.0788479894399643

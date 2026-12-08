@@ -1,0 +1,6 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,512,130816,0,6,0.15861869871855125,1309,6
+projected-34000 (seed 28),512,130816,0,1355,0.15861869871855125,17052,1352
+layout-pretrained-34000 (seed 28),512,130816,0,1476,0.15861869871855125,15647,1467
+projected-34000 (seed 29),512,130816,0,902,0.15861869871855125,12186,899
+layout-pretrained-34000 (seed 29),512,130816,0,963,0.15861869871855125,12892,960

@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,54,1,2,55,0.03207028657197952,9,0.04561486467719078
+Extra 8 px blocks: 0,64,49,3,5,51,0.057592421770095825,11,0.07664104551076889
+Extra 8 px blocks: 4,64,49,3,5,51,0.05496887117624283,11,0.07690797001123428

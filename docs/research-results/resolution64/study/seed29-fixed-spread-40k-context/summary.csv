@@ -1,0 +1,5 @@
+judge,anchor,anchors,changed_verdicts,mean_absolute_shift,max_absolute_shift
+layout-pretrained-40000,real,512,170,3.6724158937722677,6.184947371482849
+layout-pretrained-40000,generated,512,85,3.8431251059955684,6.614335536956787
+fixed-spread-40000,real,512,0,0.0,0.0
+fixed-spread-40000,generated,512,0,0.0,0.0

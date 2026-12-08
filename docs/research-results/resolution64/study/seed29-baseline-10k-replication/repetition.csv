@@ -1,0 +1,4 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,512,130816,0,6,0.15861855,1309,6
+filtered-demod-10000 (seed 28),512,130816,0,976,0.15861855,16100,965
+filtered-demod-10000 (seed 29),512,130816,0,589,0.15861855,13034,583

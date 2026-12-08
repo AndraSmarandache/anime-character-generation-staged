@@ -1,0 +1,4 @@
+group,n,median_paired_rgb_mae,eyes_eligible,large_eye_colour_gap
+No guidance,24,0.0,22,12
+Middle interval,24,1.7144368489583335,22,10
+Full-range guidance,24,4.092732747395834,21,9

@@ -1,0 +1,30 @@
+{
+  "checkpoint": ".runtime/nvidia-edm/ffhq-64.pkl",
+  "vendor": ".runtime/nvidia-edm",
+  "out": "outputs/resolution64/study/ffhq-edm-transfer-full-226501",
+  "reviewed_exclusions": "docs/research-results/resolution64/study/portrait-crop-audit/exclusions.csv",
+  "arm": "full",
+  "device": "mps",
+  "steps": 240,
+  "batch": 4,
+  "lr": 0.0001,
+  "seed": 226501,
+  "sample_seed": 226502,
+  "sample_count": 16,
+  "solver_steps": 40,
+  "images": 13469,
+  "excluded_paths": [
+    "data/1394.png",
+    "data/15246.png",
+    "data/17778.png",
+    "data/4939.png",
+    "data/5384.png",
+    "data/6282.png",
+    "data/6662.png",
+    "data/8118.png"
+  ],
+  "trainable_params": 61805571,
+  "total_params": 61805571,
+  "source_sha256": "f6f8f24a2b46ae79807b0f919e2550c6ed37cc3f8b7a2100629092cad9b5d2f5",
+  "vendor_revision": "008a4e5316c8e3bfe61a62f874bddba254295afb"
+}

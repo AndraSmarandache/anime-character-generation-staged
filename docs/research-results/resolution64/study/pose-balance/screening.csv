@@ -1,0 +1,4 @@
+split,original,detector_unconfirmed,known_nonface,screened,usable_geometry,both_open_near_frontal_proxy
+test,1685,32,0,1653,1646,702
+train,13647,174,2,13473,13447,5881
+val,1697,37,5,1660,1656,714

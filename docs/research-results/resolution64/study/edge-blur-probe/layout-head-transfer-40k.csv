@@ -1,0 +1,4 @@
+run,auc_original_vs_soft,paired_accuracy,median_margin
+40k control,0.590576171875,0.7421875,1.1516773
+40k early residual,0.5782585144042969,0.68359375,0.9064595
+40k edge rank,0.847442626953125,0.998046875,4.69162

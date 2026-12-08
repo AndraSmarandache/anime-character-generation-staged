@@ -1,0 +1,6 @@
+group,n,eligible,large_colour_gap,large_aperture_gap,either_flag
+Real validation,64,54,2,2,4
+Ordinary draw,64,59,28,7,32
+Highest score,64,62,28,2,29
+Score with diversity,64,57,30,1,30
+With eye-pair screen,64,57,9,0,9

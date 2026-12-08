@@ -1,0 +1,16 @@
+{
+  "resolution": 64,
+  "split_sizes": {
+    "test": 1685,
+    "train": 13647,
+    "val": 1697
+  },
+  "manifest_sha256": "bccdc0a1b8f9d4501c6b13f2e8e81fed933b8809fb0b0c13750bc8a9186a5864",
+  "archive_sha256": "b50c3f2e1bbad0d119f8c5748a0d01138cb56152fb8997ce5c8b139129bf3c23",
+  "torch": "2.9.1",
+  "device": "mps",
+  "warmup": 8000,
+  "extension": 2000,
+  "batch": 32,
+  "seed": 28
+}

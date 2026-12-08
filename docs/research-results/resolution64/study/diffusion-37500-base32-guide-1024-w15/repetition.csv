@@ -1,0 +1,4 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,64,2016,0,0,0.15637414138478833,21,0
+Ordinary Heun,64,2016,0,0,0.15637414138478833,95,0
+Autoguidance w=1.5,64,2016,0,0,0.15637414138478833,51,0

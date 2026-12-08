@@ -1,0 +1,3 @@
+measure,jointly_eligible,earlier_flagged,later_flagged,crossed_below_threshold,crossed_above_threshold,two_sided_exact_p
+Iris chroma,47,1,1,1,1,1.0
+Eye aperture,47,7,3,4,0,0.125

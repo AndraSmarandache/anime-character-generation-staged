@@ -1,0 +1,13 @@
+{
+  "continuation_updates": 256,
+  "starting_checkpoint_updates": 37500,
+  "validation_seed": 375043,
+  "noise_levels": [
+    0.09,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "validation_portraits": 96,
+  "device": "cpu"
+}

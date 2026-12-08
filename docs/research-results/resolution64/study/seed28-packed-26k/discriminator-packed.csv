@@ -1,0 +1,3 @@
+setting,weights,images_per_score,scores_per_group,real_positive,fake_positive,auc
+packed-26000,live,2,256,0.82421875,0.203125,0.9052581787109375
+packed-26000,ema,2,256,0.82421875,0.0,1.0

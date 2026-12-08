@@ -1,0 +1,6 @@
+setting,median_image_mean_rgb_range,pct_channels_at_byte_endpoints,median_pair_rgb_mae_vs_ordinary
+Ordinary Heun,41.198,4.009247,0
+"Guide 1024, w=1.15",51.56042,4.808172,9.040853
+"Guide 2048, w=1.15",48.6908,4.568227,6.564982
+"Guide 1024, w=1.5",72.0282,25.09613,34.47449
+"Guide 1024, w=1.5, rescale .7",74.70752,5.029551,27.45166

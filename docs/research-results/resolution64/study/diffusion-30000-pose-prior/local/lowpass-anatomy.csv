@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,51,0.04811730980873108,8,0.06600053608417511
+Original EMA,64,58,0.059809885919094086,2,0.0771976187825203
+Landmark adapter,64,56,0.05021708458662033,7,0.07305518537759781

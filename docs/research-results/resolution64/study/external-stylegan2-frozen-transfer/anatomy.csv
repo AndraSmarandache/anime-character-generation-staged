@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,iris_gap_over_20,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,47,1,50,0.03497084230184555,14,0.04525846615433693
+Published StyleGAN2,64,52,7,52,0.04746534302830696,12,0.057058703154325485
+Adapted StyleGAN2,64,57,8,57,0.05355541780591011,7,0.055282093584537506

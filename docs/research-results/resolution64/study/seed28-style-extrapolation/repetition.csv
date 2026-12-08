@@ -1,0 +1,5 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3
+Real validation,512,130816,0,6
+ψ = 1.00,512,130816,0,816
+ψ = 1.15,512,130816,0,813
+ψ = 1.30,512,130816,0,800

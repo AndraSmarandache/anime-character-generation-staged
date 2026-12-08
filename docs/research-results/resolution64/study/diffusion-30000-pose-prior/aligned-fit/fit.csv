@@ -1,0 +1,4 @@
+pose,training_shapes,components,target_variance
+Left turn,1515,42,0.995
+Near frontal,11045,43,0.995
+Right turn,886,40,0.995

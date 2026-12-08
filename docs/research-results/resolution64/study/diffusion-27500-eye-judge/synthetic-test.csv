@@ -1,0 +1,5 @@
+severity,judge,portraits,roc_auc,mean_matched_margin,fraction_matched_margin_positive
+Weaker,Separate eyes,512,0.5007953643798828,0.0,0.0
+Weaker,Paired eyes,512,0.938847541809082,5.1806264,0.96875
+Training range,Separate eyes,512,0.501338005065918,0.0,0.0
+Training range,Paired eyes,512,0.98907470703125,8.711245,0.990234375

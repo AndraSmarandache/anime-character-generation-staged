@@ -1,0 +1,4 @@
+comparison,n,median_rgb_mae,median_block8_rgb_mae
+Original to expanded,24,14.41622,9.608846
+Original to bypassed,24,14.025595,9.512735
+Expanded to bypassed,24,0.24694824,0.14139812

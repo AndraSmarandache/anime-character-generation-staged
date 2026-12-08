@@ -1,0 +1,97 @@
+group,archive_path,damaged_eye_mae,remaining_strip_mae
+Damaged input,data/11998.png,40.239666,0.0
+Damaged input,data/20456.png,62.69499,0.0
+Damaged input,data/5577.png,69.717384,0.0
+Damaged input,data/10200.png,39.03798,0.0
+Damaged input,data/5788.png,61.50447,0.0
+Damaged input,data/18189.png,59.830086,0.0
+Damaged input,data/7885.png,78.1719,0.0
+Damaged input,data/2265.png,50.94566,0.0
+Damaged input,data/13423.png,64.37893,0.0
+Damaged input,data/5881.png,76.11263,0.0
+Damaged input,data/16956.png,51.626343,0.0
+Damaged input,data/16399.png,84.84779,0.0
+Damaged input,data/11075.png,66.94661,0.0
+Damaged input,data/16229.png,59.668564,0.0
+Damaged input,data/4575.png,55.873604,0.0
+Damaged input,data/12874.png,61.170265,0.0
+Damaged input,data/10953.png,57.182873,0.0
+Damaged input,data/19053.png,62.26836,0.0
+Damaged input,data/2907.png,52.991135,0.0
+Damaged input,data/11470.png,37.25109,0.0
+Damaged input,data/19190.png,52.80572,0.0
+Damaged input,data/89.png,64.83617,0.0
+Damaged input,data/13680.png,75.31909,0.0
+Damaged input,data/8846.png,53.62829,0.0
+Final composite,data/11998.png,55.89603,39.7972
+Final composite,data/20456.png,70.30536,74.31352
+Final composite,data/5577.png,70.68354,74.60105
+Final composite,data/10200.png,78.19752,84.17373
+Final composite,data/5788.png,65.686806,63.912376
+Final composite,data/18189.png,62.51582,68.86685
+Final composite,data/7885.png,86.989,85.59609
+Final composite,data/2265.png,77.99047,67.80046
+Final composite,data/13423.png,84.671036,66.4729
+Final composite,data/5881.png,85.685555,77.356995
+Final composite,data/16956.png,82.84135,72.11954
+Final composite,data/16399.png,96.53563,75.134674
+Final composite,data/11075.png,72.48827,86.84754
+Final composite,data/16229.png,84.46545,73.51057
+Final composite,data/4575.png,65.33266,66.05182
+Final composite,data/12874.png,68.27629,75.293045
+Final composite,data/10953.png,82.02294,76.0316
+Final composite,data/19053.png,89.201454,66.98282
+Final composite,data/2907.png,72.95661,65.98775
+Final composite,data/11470.png,76.49721,56.801056
+Final composite,data/19190.png,85.759476,71.19059
+Final composite,data/89.png,77.63946,71.887085
+Final composite,data/13680.png,85.328964,64.57104
+Final composite,data/8846.png,88.19368,71.77791
+Context at each step,data/11998.png,58.151516,38.284313
+Context at each step,data/20456.png,70.75937,71.175095
+Context at each step,data/5577.png,70.75457,74.491516
+Context at each step,data/10200.png,80.17361,83.22537
+Context at each step,data/5788.png,65.83486,62.48274
+Context at each step,data/18189.png,61.454132,66.498665
+Context at each step,data/7885.png,85.87338,83.64896
+Context at each step,data/2265.png,78.38202,66.2097
+Context at each step,data/13423.png,83.516594,64.88693
+Context at each step,data/5881.png,86.62137,74.95937
+Context at each step,data/16956.png,84.01768,71.49753
+Context at each step,data/16399.png,98.36298,72.51321
+Context at each step,data/11075.png,72.85543,82.96204
+Context at each step,data/16229.png,84.30782,68.510826
+Context at each step,data/4575.png,65.635704,62.484783
+Context at each step,data/12874.png,68.04527,74.27464
+Context at each step,data/10953.png,80.8502,74.34641
+Context at each step,data/19053.png,88.53898,64.36379
+Context at each step,data/2907.png,73.06979,62.245995
+Context at each step,data/11470.png,74.91232,55.76468
+Context at each step,data/19190.png,86.76788,70.85736
+Context at each step,data/89.png,79.288506,68.98458
+Context at each step,data/13680.png,85.29362,63.011784
+Context at each step,data/8846.png,88.21739,69.04652
+Learned context,data/11998.png,64.09665,40.96721
+Learned context,data/20456.png,72.78334,73.33834
+Learned context,data/5577.png,71.76261,74.418594
+Learned context,data/10200.png,81.417694,84.70666
+Learned context,data/5788.png,65.54076,64.14315
+Learned context,data/18189.png,61.407333,67.662025
+Learned context,data/7885.png,85.11828,84.034584
+Learned context,data/2265.png,79.57834,67.54968
+Learned context,data/13423.png,84.629326,68.86668
+Learned context,data/5881.png,87.9462,75.317665
+Learned context,data/16956.png,84.19279,72.95197
+Learned context,data/16399.png,99.497734,74.01778
+Learned context,data/11075.png,74.27522,84.67533
+Learned context,data/16229.png,83.918045,69.33641
+Learned context,data/4575.png,66.41659,63.827633
+Learned context,data/12874.png,69.50868,76.79098
+Learned context,data/10953.png,74.69178,72.83227
+Learned context,data/19053.png,91.279686,65.221245
+Learned context,data/2907.png,75.63629,64.47349
+Learned context,data/11470.png,76.25847,57.661472
+Learned context,data/19190.png,86.877716,73.32522
+Learned context,data/89.png,80.616554,71.98852
+Learned context,data/13680.png,85.68778,63.788944
+Learned context,data/8846.png,88.68422,69.69616

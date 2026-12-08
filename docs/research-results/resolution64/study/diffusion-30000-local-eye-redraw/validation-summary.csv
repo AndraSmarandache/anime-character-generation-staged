@@ -1,0 +1,4 @@
+group,damage_mae_mean,damage_mae_median,border_mae_mean,border_mae_median
+Damaged input,59.863438,60.965202,0.0,0.0
+24-step redraw,59.606644,59.80629,19.450197,19.188732
+Redraw with jumps,58.1725,59.45376,21.20906,20.943583

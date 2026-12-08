@@ -1,0 +1,5 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches
+All matched,Guide at sigma >= 0,64,2.4251785,0.06448599,49
+All matched,Guide at sigma >= 2,64,3.155472,0.08043027,47
+Turned guide,Guide at sigma >= 0,12,2.3486943,0.066852294,11
+Turned guide,Guide at sigma >= 2,12,3.067965,0.08697712,11

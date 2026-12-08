@@ -1,0 +1,17 @@
+{
+  "model": "TWDNEv3 StyleGAN2",
+  "checkpoint_sha256": "0bbb5db55f2010bf76f74075f53a9db979a921276faa589731ee9d61c6e77713",
+  "runtime": "1.24.4",
+  "seed": 402071,
+  "count": 64,
+  "native_resolution": 512,
+  "shape": [
+    64,
+    64,
+    64,
+    3
+  ],
+  "psi": 1.0,
+  "resize": "Pillow Lanczos",
+  "crops_changed": 51
+}

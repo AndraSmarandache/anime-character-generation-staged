@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,47,1,1,48,0.028215527534484863,16,0.0637911707162857
+"10,000 updates",64,56,30,10,56,0.06448043882846832,8,0.05736052989959717
+"12,500 updates",64,56,23,3,56,0.063225157558918,8,0.05156125873327255

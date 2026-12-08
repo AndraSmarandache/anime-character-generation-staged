@@ -1,0 +1,3 @@
+run,auc_original_vs_soft,paired_accuracy,median_margin
+38k control,0.6421623229980469,0.8125,1.4588388
+38k edge rank,0.8363265991210938,0.98046875,4.2406945

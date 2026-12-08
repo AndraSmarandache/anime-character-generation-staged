@@ -1,0 +1,7 @@
+subset,group,n,median_absolute_pose_error,turn_side_matches
+All matched,Score with diversity,64,0.059875064,48
+All matched,With eye-pair screen,64,0.05931097,46
+Turned guide,Score with diversity,7,0.07628952,7
+Turned guide,With eye-pair screen,7,0.07628952,7
+Changed choice,Score with diversity,9,0.08674204,8
+Changed choice,With eye-pair screen,9,0.04683271,6

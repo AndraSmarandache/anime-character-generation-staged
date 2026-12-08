@@ -1,0 +1,4 @@
+comparison,n,median_rgb_mae,p90_rgb_mae
+weighted minus uniform,128,0.6953939,0.91437984
+weighted minus original,24,8.842814,12.381965
+uniform minus original,24,8.838257,12.227171

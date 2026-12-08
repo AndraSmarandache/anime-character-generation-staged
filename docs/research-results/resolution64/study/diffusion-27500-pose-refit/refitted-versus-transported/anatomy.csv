@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,53,1,2,53,0.03288627043366432,11,0.062244635075330734
+Transported adapter,64,57,4,6,57,0.051961563527584076,7,0.0658964067697525
+Refitted adapter,64,56,2,6,56,0.051037270575761795,8,0.05869387462735176

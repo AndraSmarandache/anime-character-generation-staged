@@ -1,0 +1,4 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,64,2016,0,1,0.15602113974056853,21,1
+"37,500 updates",64,2016,0,0,0.15602113974056853,91,0
+"40,000 updates",64,2016,0,0,0.15602113974056853,77,0

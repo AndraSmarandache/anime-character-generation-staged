@@ -1,0 +1,4 @@
+variant,marked_pixels,changed_pixels,changed_outside_mark
+Interpolation,6,6,0
+Learned correction,6,6,0
+EDM correction,6,6,0

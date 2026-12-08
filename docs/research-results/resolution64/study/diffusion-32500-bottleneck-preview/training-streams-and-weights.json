@@ -1,0 +1,12 @@
+{
+  "continued_updates": 640,
+  "shared_tensors": 335,
+  "matched_random_streams": {
+    "rng": true,
+    "torch_rng": true,
+    "accelerator_rng": true
+  },
+  "ema_parameter_rms_control_minus_parent": 0.0014705101527373,
+  "ema_parameter_rms_expanded_minus_parent": 0.0014570664291426827,
+  "ema_parameter_rms_expanded_minus_control": 0.0003388118144268282
+}

@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,128,103,3,3,103,0.037586260586977005,25,0.05214037373661995
+Ordinary Heun,128,107,8,12,108,0.05399429053068161,20,0.07238898426294327
+Flip-averaged EDM,128,112,6,12,113,0.05535411834716797,15,0.06838788092136383

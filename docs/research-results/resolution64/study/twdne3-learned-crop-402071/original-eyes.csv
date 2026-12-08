@@ -1,0 +1,8 @@
+group,eligible,iris_gap_over_20
+Real validation,50,2
+Compact EDM,53,4
+External StyleGAN,55,10
+External StyleGAN2,53,4
+TWDNEv3 resized,19,2
+TWDNEv3 cropped,21,2
+TWDNEv3 aligned,39,4

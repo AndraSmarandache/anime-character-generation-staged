@@ -1,0 +1,5 @@
+condition,median_rgb_mae_from_source,median_fine_rgb_deviation
+Published,0.0,11.191427
+All blocks updated,28.555094,14.243856
+Frozen during training,26.2039,13.215231
+Restored after training,17.005697,11.440084

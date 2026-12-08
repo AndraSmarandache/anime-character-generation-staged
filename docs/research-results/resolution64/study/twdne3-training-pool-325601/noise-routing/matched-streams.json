@@ -1,0 +1,10 @@
+{
+  "updates": 512,
+  "common_rng_states": {
+    "rng": true,
+    "torch_rng": true,
+    "accelerator_rng": true
+  },
+  "matched_synthetic_rng": true,
+  "synthetic_draws_per_mixture": 512
+}

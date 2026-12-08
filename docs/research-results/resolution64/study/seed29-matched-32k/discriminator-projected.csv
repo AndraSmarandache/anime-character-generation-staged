@@ -1,0 +1,7 @@
+setting,weights,decision_unit,images_per_score,scores_per_group,real_positive,fake_positive,auc
+projected-32000,live,image,1,512,0.806640625,0.11328125,0.9161148071289062
+projected-32000,ema,image,1,512,0.806640625,0.0,0.9898452758789062
+diversity-32000,live,image,1,512,0.8515625,0.25,0.8950881958007812
+diversity-32000,ema,image,1,512,0.8515625,0.00390625,0.9863510131835938
+reconstruction-32000,live,image,1,512,0.8125,0.0703125,0.9317398071289062
+reconstruction-32000,ema,image,1,512,0.8125,0.00390625,0.9842796325683594

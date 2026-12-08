@@ -1,0 +1,5 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,512,130816,0,4,0.15856487117383336,1309,4
+Ordinary draw,512,130816,0,773,0.15856487117383336,13466,773
+Best of four,512,130816,0,1189,0.15856487117383336,27114,1189
+Score and variety,512,130816,0,698,0.15856487117383336,21152,697

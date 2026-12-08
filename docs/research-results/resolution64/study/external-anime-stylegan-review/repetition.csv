@@ -1,0 +1,5 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,64,2016,0,0,0.16226907635207408,21,0
+Compact EDM,64,2016,0,0,0.16226907635207408,92,0
+External StyleGAN,64,2016,0,0,0.16226907635207408,79,0
+External StyleGAN2,64,2016,0,0,0.16226907635207408,176,0

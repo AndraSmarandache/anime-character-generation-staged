@@ -1,0 +1,4 @@
+tile,category,note,group,sample_index,control_logit,classified_as_real
+71,major,repeated eye and cheek artifacts,layout-pretrained-36000 (seed 28),441,4.6683073,True
+119,major,dark circular artifact below eyes,layout-pretrained-36000 (seed 28),32,4.3290052,True
+120,major,repeated eye and cheek artifacts,layout-pretrained-36000 (seed 28),140,4.6526847,True

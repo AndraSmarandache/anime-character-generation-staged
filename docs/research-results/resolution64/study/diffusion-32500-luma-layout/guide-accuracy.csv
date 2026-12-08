@@ -1,0 +1,17 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches,target,reader
+All matched,Withheld,23,10.297669410705566,0.20893017947673798,6,Original guide,Anime face detector
+All matched,Guided,23,9.995484352111816,0.2011130452156067,8,Original guide,Anime face detector
+Turned guide,Withheld,6,11.16708755493164,0.30340540409088135,2,Original guide,Anime face detector
+Turned guide,Guided,6,10.344772338867188,0.3529467284679413,2,Original guide,Anime face detector
+All matched,Withheld,23,9.696908950805664,0.16799992322921753,15,Reflected guide,Anime face detector
+All matched,Guided,23,9.39926815032959,0.14104583859443665,13,Reflected guide,Anime face detector
+Turned guide,Withheld,7,11.73336124420166,0.23364999890327454,5,Reflected guide,Anime face detector
+Turned guide,Guided,7,10.577168464660645,0.2439846396446228,4,Reflected guide,Anime face detector
+All matched,Withheld,24,4.8609113693237305,0.11383867263793945,11,Original guide,Independent probe
+All matched,Guided,24,4.248847007751465,0.0945783406496048,13,Original guide,Independent probe
+Turned guide,Withheld,0,,,0,Original guide,Independent probe
+Turned guide,Guided,0,,,0,Original guide,Independent probe
+All matched,Withheld,24,4.1387481689453125,0.10532209277153015,16,Reflected guide,Independent probe
+All matched,Guided,24,3.9729766845703125,0.06890912353992462,17,Reflected guide,Independent probe
+Turned guide,Withheld,0,,,0,Reflected guide,Independent probe
+Turned guide,Guided,0,,,0,Reflected guide,Independent probe

@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,54,0.04334705322980881,7,0.05996066331863403
+"37,500 updates",64,48,0.05322238802909851,10,0.07386340200901031
+"40,000 updates",64,49,0.05369783565402031,9,0.0797528326511383

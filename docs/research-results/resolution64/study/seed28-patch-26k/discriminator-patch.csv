@@ -1,0 +1,3 @@
+setting,weights,decision_unit,images_per_score,scores_per_group,real_positive,fake_positive,auc
+patch-26000,live,patch,1,32768,0.6143798828125,0.39874267578125,0.6518453094176948
+patch-26000,ema,patch,1,32768,0.6143798828125,0.435791015625,0.6285930415615439

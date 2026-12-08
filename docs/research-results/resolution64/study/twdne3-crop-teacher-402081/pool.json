@@ -1,0 +1,11 @@
+{
+  "seed": 402081,
+  "source_portraits": 256,
+  "changed_crops": 240,
+  "passed_64px_screen": 234,
+  "paired_pool_size": 232,
+  "npz_sha256": {
+    "border": "28a304c99974ff49e32e158075d812a70443061d8f4b9145c1d03b0c868af8a7",
+    "learned": "33809929c5af5bfbc3faa414f3cd78d8e46d8540ab9978410e0d62d93174317a"
+  }
+}

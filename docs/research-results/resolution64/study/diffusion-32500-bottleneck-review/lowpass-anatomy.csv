@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,50,0.04193410277366638,12,0.059179723262786865
+Extra 8 px blocks: 0,64,46,0.05523017793893814,9,0.06390777975320816
+Extra 8 px blocks: 4,64,46,0.04753156751394272,8,0.06542034447193146

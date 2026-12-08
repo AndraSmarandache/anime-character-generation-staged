@@ -1,0 +1,4 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,512,130816,0,6,0.15861869871855125,1309,6
+layout-pretrained-38000,512,130816,0,542,0.15861869871855125,13939,539
+fixed-spread-38000,512,130816,0,1339,0.15861869871855125,24144,1335

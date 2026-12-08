@@ -1,0 +1,2 @@
+setting,validation_images,reconstruction_mae,shifted_reconstruction_mae,constant_training_median_mae
+reconstruction-30000,512,0.16971521079540253,0.4542257487773895,0.3507075011730194

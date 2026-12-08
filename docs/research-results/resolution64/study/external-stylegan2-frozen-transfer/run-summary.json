@@ -1,0 +1,8 @@
+{
+  "updates": 512,
+  "training_draws": 2048,
+  "available_training_crops": 13469,
+  "device": "mps",
+  "frozen_tensors_unchanged": 14,
+  "paired_sample_count": 64
+}

@@ -1,0 +1,22 @@
+{
+  "model": "cagliostrolab/animagine-xl-4.0",
+  "revision": "2b7c1b397761bf5bd3cc42e5b39ec99314a75a96",
+  "files": {
+    "text_encoder/model.safetensors": {
+      "size": 246144152,
+      "sha256": "73528dedc471ea62c5d24bab6621e2ef6890aa136ca080c53f2d205c39ab18df"
+    },
+    "text_encoder_2/model.safetensors": {
+      "size": 1389382176,
+      "sha256": "1669a15b906d7a8cc7e919fa44769750e612fe580e3d8ceed60acbc212aea1ca"
+    },
+    "unet/diffusion_pytorch_model.safetensors": {
+      "size": 5135149760,
+      "sha256": "3e16857a3a195315e01b47d8b76b7e932856cc71e9b5812c03f891de98551743"
+    },
+    "vae/diffusion_pytorch_model.safetensors": {
+      "size": 167335342,
+      "sha256": "6353737672c94b96174cb590f711eac6edf2fcce5b6e91aa9d73c5adc589ee48"
+    }
+  }
+}

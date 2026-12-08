@@ -1,0 +1,5 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches
+All matched,Transported adapter,64,2.4575028,0.065627605,48
+All matched,Refitted adapter,64,2.4251785,0.06448599,49
+Turned guide,Transported adapter,12,2.4528365,0.07615799,11
+Turned guide,Refitted adapter,12,2.3486943,0.066852294,11

@@ -1,0 +1,10 @@
+split,archive_path,reason
+train,data/15246.png,torso without a face
+train,data/17778.png,neck and torso without a face
+train,data/4939.png,torso without a face
+train,data/8118.png,torso-focused crop with no usable face
+val,data/6282.png,clothing and hair without a face
+val,data/1394.png,torso without a face
+val,data/5384.png,clothing without a face
+val,data/6662.png,torso without a face
+val,data/10736.png,photograph rather than an anime illustration

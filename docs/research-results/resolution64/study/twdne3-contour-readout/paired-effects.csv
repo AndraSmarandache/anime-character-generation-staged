@@ -1,0 +1,7 @@
+panel,metric,median_candidate_minus_control,changed_for_the_better,compared
+held_out,signed_edge_mae,-0.42629350000000166,55,64
+held_out,aligned_strong_edges,4.155274272932893,63,64
+held_out,pooled_chroma_mae,0.7958984999999998,27,64
+fresh,signed_edge_mae,-0.40430599999999917,59,64
+fresh,aligned_strong_edges,4.48555817176435,64,64
+fresh,pooled_chroma_mae,1.0578349999999999,26,64

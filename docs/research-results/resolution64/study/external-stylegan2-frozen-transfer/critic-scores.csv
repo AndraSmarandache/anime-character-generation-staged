@@ -1,0 +1,7 @@
+critic,group,n,positive,mean_logit
+Published critic,Real validation,64,37,0.24160349369049072
+Published critic,Published generator,64,6,-0.4503155052661896
+Published critic,Adapted EMA,64,2,-0.9693302512168884
+Adapted critic,Real validation,64,25,-0.010884500108659267
+Adapted critic,Published generator,64,7,-0.5591118335723877
+Adapted critic,Adapted EMA,64,11,-0.6270158290863037

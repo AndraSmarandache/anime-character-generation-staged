@@ -1,0 +1,5 @@
+setting,weights,decision_unit,images_per_score,scores_per_group,real_positive,fake_positive,auc
+projected-24000 (seed 28),live,image,1,512,0.88671875,0.10546875,0.9500350952148438
+projected-24000 (seed 28),ema,image,1,512,0.88671875,0.001953125,0.9931869506835938
+projected-24000 (seed 29),live,image,1,512,0.828125,0.080078125,0.9331474304199219
+projected-24000 (seed 29),ema,image,1,512,0.828125,0.001953125,0.9906272888183594

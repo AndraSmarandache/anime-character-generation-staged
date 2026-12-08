@@ -1,0 +1,5 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches
+All matched,Original EMA,64,4.7106667,0.09887734,34
+All matched,Landmark adapter,64,2.9296775,0.06595817,47
+Turned guide,Original EMA,14,4.942487,0.21085721,7
+Turned guide,Landmark adapter,14,3.494663,0.101655446,12

@@ -1,0 +1,3 @@
+model,common_turns_n,median_abs_target_shift,median_abs_actual_shift,correct_direction,same_side
+Stem,15,0.484261155128479,0.007897600531578092,8,14
+Multiscale,15,0.484261155128479,0.2957317680120467,14,4

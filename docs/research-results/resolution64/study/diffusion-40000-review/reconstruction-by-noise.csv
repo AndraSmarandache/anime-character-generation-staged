@@ -1,0 +1,7 @@
+run,step,sigma,n,valid_probe_estimates,component_rgb_mae,component_gradient_mae,median_eye_displacement_px,median_face_displacement_px,coarse_rgb_mae
+diffusion-edm-base64-seed31,40000,0.08,96,96,4.14203,5.448589,0.08791714,0.1007787,1.319181
+diffusion-edm-base64-seed31,40000,0.3,96,96,9.250599,11.36531,0.210571,0.2525575,3.526208
+diffusion-edm-base64-seed31,40000,0.585,96,96,13.5119,15.68773,0.333513,0.3853593,5.799871
+diffusion-edm-base64-seed31,40000,1.1,96,96,19.01182,20.47118,0.5489732,0.6545985,9.223763
+diffusion-edm-base64-seed31,40000,1.9,96,96,25.3925,24.79662,0.8634398,0.9852557,13.49756
+diffusion-edm-base64-seed31,40000,3.26,96,96,32.0261,27.68075,1.327315,1.456301,18.80647

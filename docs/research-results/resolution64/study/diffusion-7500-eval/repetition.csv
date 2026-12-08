@@ -1,0 +1,5 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,512,130816,0,7,0.16187482829853916,1309,7
+Demo 36k,512,130816,0,701,0.16187482829853916,15680,695
+Demo + repair,512,130816,0,580,0.16187482829853916,19304,577
+Diffusion 7.5k,512,130816,0,0,0.16187482829853916,14368,0

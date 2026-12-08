@@ -1,0 +1,4 @@
+check,n,mean,max,fraction_increased,inside_training_band_before,inside_training_band_after
+rotation/scaling/translation,1660,1.945286065563323e-08,4.76837158203125e-06,,,
+eyelid positions only,1660,0.0,0.0,,,
+jaw and mouth displacement,1656,0.01648438535630703,,0.9667874574661255,0.7560386657714844,0.3417874276638031

@@ -1,0 +1,4 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,64,2016,0,1,0.15852887127374046,21,1
+Full guide,64,2016,0,0,0.15852887127374046,104,0
+Pooled guide (8 px),64,2016,0,0,0.15852887127374046,100,0

@@ -1,0 +1,33 @@
+{
+  "source_seeds": [
+    318602,
+    402071
+  ],
+  "device": "mps",
+  "training_count": 13446,
+  "quantiles": [
+    0.1,
+    0.9
+  ],
+  "eye_geometry": [
+    "centre_x",
+    "centre_y",
+    "distance"
+  ],
+  "ranges": [
+    [
+      0.46931585669517517,
+      0.36767852306365967,
+      0.361047625541687
+    ],
+    [
+      0.5268885493278503,
+      0.43288904428482056,
+      0.43296247720718384
+    ]
+  ],
+  "face_confidence": 0.3,
+  "eye_confidence": 0.5,
+  "yolo_sha256": "23bbc708146bcbc1c910f00fe152adbc70d7658d875a0121eaf4ee61d978b2c4",
+  "landmark_sha256": "e71271376406a743c01528a0460637fcc06e72aeeea583f85007cc72dc8b7a4a"
+}

@@ -1,0 +1,5 @@
+group,n,eligible,median_chroma_gap,above_20,eligible_median_gap,eligible_above_20
+Real validation,64,51,5.161824,3,4.4094768,1
+w1,64,57,26.09283,41,26.771963,38
+w1 + eye colour,64,57,10.884641,8,11.644448,8
+step_10000,64,59,19.367287,30,19.073689,26

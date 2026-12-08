@@ -1,0 +1,4 @@
+group,images,pairs,close_hash_pairs,median_nearest_train_rgb_rms,min_nearest_train_rgb_rms
+Real validation,128,8128,0,59.20257,26.72034
+Raw diffusion,128,8128,0,65.25188,48.752083
+Repaired diffusion,128,8128,0,64.39846,47.190025

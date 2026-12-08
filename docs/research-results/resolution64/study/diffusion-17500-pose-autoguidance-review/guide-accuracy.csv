@@ -1,0 +1,5 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches
+All matched,Landmark adapter,64,2.5489979,0.05383864,49
+All matched,Same-pose autoguidance,64,2.5663464,0.054100446,49
+Turned guide,Landmark adapter,11,2.970221,0.068689585,11
+Turned guide,Same-pose autoguidance,11,2.978908,0.069846585,11

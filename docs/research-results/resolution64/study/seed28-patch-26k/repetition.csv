@@ -1,0 +1,4 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,512,130816,0,6,0.15861855,1309,6
+projected-26000,512,130816,0,1760,0.15861855,17663,1752
+patch-26000,512,130816,0,1071,0.15861855,18266,1067

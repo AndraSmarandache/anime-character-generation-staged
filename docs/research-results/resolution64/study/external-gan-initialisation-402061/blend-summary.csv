@@ -1,0 +1,6 @@
+condition,rgb_mae_from_source,fine_rgb_deviation
+Published,0.0,11.191427
+25% update,7.36767578125,11.864279
+50% update,14.0989990234375,12.575541
+Keep fine blocks,17.005696614583332,11.440084
+Full update,28.555094401041668,14.243856

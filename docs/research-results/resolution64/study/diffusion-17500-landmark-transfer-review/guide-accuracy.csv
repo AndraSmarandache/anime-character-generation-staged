@@ -1,0 +1,5 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches
+All matched,"15,000 updates",64,2.3405676,0.057843335,47
+All matched,"17,500 updates",64,2.3536882,0.06815225,45
+Turned guide,"15,000 updates",10,2.6797318,0.078077614,9
+Turned guide,"17,500 updates",10,2.609435,0.13230266,9

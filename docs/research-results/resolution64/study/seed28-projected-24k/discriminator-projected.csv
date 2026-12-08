@@ -1,0 +1,3 @@
+setting,weights,real_positive,fake_positive,auc
+projected-24000,live,0.88671875,0.10546875,0.9500350952148438
+projected-24000,ema,0.88671875,0.001953125,0.9931869506835938

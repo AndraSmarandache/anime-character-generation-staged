@@ -1,0 +1,5 @@
+group,pooled_chroma_mae,signed_edge_mae,edge_strength
+teacher,0.0,0.0,18.994556
+spatial,21.28125,19.052969,8.524672
+conditioned,17.98991,18.171965,7.140033
+shifted,23.882488,18.820618,6.9691873

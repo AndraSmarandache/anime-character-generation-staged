@@ -1,0 +1,7 @@
+group,target,rgb_mae,pooled_mae
+Ordinary,P2,2.692464,2.346354
+P2,Ordinary,2.692464,2.346354
+P2 early,Ordinary,2.619507,2.302409
+P2 early,P2,0.392741,0.211222
+P2 late,Ordinary,0.393758,0.213338
+P2 late,P2,2.617310,2.300985

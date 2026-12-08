@@ -1,0 +1,9 @@
+{
+  "device": "mps",
+  "latent_seed": 402062,
+  "noise_seed": 402063,
+  "endpoint_rgb_mae": {
+    "Published": 0.0,
+    "Full update": 0.0
+  }
+}

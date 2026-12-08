@@ -1,0 +1,145 @@
+group,archive_path,damage_mae,border_mae
+Damaged input,data/261.png,68.51285,0.0
+Damaged input,data/12324.png,59.786945,0.0
+Damaged input,data/14578.png,53.20975,0.0
+Damaged input,data/18763.png,61.97558,0.0
+Damaged input,data/21464.png,62.846012,0.0
+Damaged input,data/19347.png,59.165604,0.0
+Damaged input,data/17320.png,59.14935,0.0
+Damaged input,data/719.png,55.399384,0.0
+Damaged input,data/8754.png,64.40922,0.0
+Damaged input,data/21310.png,50.837936,0.0
+Damaged input,data/3543.png,69.52619,0.0
+Damaged input,data/3787.png,67.41089,0.0
+Damaged input,data/1376.png,67.96665,0.0
+Damaged input,data/13506.png,60.06223,0.0
+Damaged input,data/14416.png,68.34358,0.0
+Damaged input,data/2781.png,69.096375,0.0
+Damaged input,data/18532.png,69.68326,0.0
+Damaged input,data/9028.png,54.16463,0.0
+Damaged input,data/6456.png,75.74444,0.0
+Damaged input,data/1438.png,65.777565,0.0
+Damaged input,data/9485.png,51.857826,0.0
+Damaged input,data/1004.png,61.473835,0.0
+Damaged input,data/6953.png,70.43987,0.0
+Damaged input,data/11709.png,55.647305,0.0
+Damaged input,data/2412.png,63.754913,0.0
+Damaged input,data/8447.png,66.65923,0.0
+Damaged input,data/19537.png,60.848713,0.0
+Damaged input,data/15184.png,56.21165,0.0
+Damaged input,data/8491.png,61.081696,0.0
+Damaged input,data/17196.png,70.14109,0.0
+Damaged input,data/8928.png,58.229557,0.0
+Damaged input,data/19427.png,45.40782,0.0
+Damaged input,data/11016.png,41.885475,0.0
+Damaged input,data/17213.png,43.84911,0.0
+Damaged input,data/18626.png,53.435078,0.0
+Damaged input,data/17857.png,49.84246,0.0
+Damaged input,data/12253.png,65.47726,0.0
+Damaged input,data/8220.png,55.744614,0.0
+Damaged input,data/17243.png,66.14481,0.0
+Damaged input,data/13553.png,62.438572,0.0
+Damaged input,data/13836.png,37.65238,0.0
+Damaged input,data/12036.png,70.62407,0.0
+Damaged input,data/2683.png,57.72872,0.0
+Damaged input,data/1375.png,57.4833,0.0
+Damaged input,data/12170.png,63.78528,0.0
+Damaged input,data/17939.png,52.490192,0.0
+Damaged input,data/14734.png,44.447643,0.0
+Damaged input,data/11527.png,65.59423,0.0
+24-step redraw,data/261.png,65.764595,17.778326
+24-step redraw,data/12324.png,50.106377,20.994991
+24-step redraw,data/14578.png,57.294342,14.650293
+24-step redraw,data/18763.png,56.749126,20.224401
+24-step redraw,data/21464.png,56.75859,20.406252
+24-step redraw,data/19347.png,60.21697,19.25264
+24-step redraw,data/17320.png,55.48926,18.88696
+24-step redraw,data/719.png,53.891895,17.551842
+24-step redraw,data/8754.png,68.933685,19.004398
+24-step redraw,data/21310.png,53.190403,19.012186
+24-step redraw,data/3543.png,64.57336,17.651447
+24-step redraw,data/3787.png,60.305664,24.397797
+24-step redraw,data/1376.png,59.130886,23.482008
+24-step redraw,data/13506.png,65.93142,20.572182
+24-step redraw,data/14416.png,65.56754,20.669895
+24-step redraw,data/2781.png,57.76276,20.471966
+24-step redraw,data/18532.png,79.003975,20.159893
+24-step redraw,data/9028.png,61.16747,13.611389
+24-step redraw,data/6456.png,70.28345,15.637289
+24-step redraw,data/1438.png,67.059395,21.578281
+24-step redraw,data/9485.png,40.720497,16.76919
+24-step redraw,data/1004.png,57.671524,17.374641
+24-step redraw,data/6953.png,66.87606,26.893408
+24-step redraw,data/11709.png,63.083267,18.061518
+24-step redraw,data/2412.png,61.303318,16.779493
+24-step redraw,data/8447.png,49.834496,20.62965
+24-step redraw,data/19537.png,61.122803,19.396982
+24-step redraw,data/15184.png,58.821423,22.23353
+24-step redraw,data/8491.png,62.68609,26.14971
+24-step redraw,data/17196.png,62.779537,21.109734
+24-step redraw,data/8928.png,58.14469,13.37605
+24-step redraw,data/19427.png,47.349594,19.124826
+24-step redraw,data/11016.png,44.832634,19.897257
+24-step redraw,data/17213.png,45.221066,10.462734
+24-step redraw,data/18626.png,54.89143,12.203863
+24-step redraw,data/17857.png,42.013504,13.971491
+24-step redraw,data/12253.png,72.795746,26.549374
+24-step redraw,data/8220.png,58.130566,19.092403
+24-step redraw,data/17243.png,71.90733,15.936283
+24-step redraw,data/13553.png,57.383663,19.05733
+24-step redraw,data/13836.png,44.826073,15.342866
+24-step redraw,data/12036.png,67.394585,23.27533
+24-step redraw,data/2683.png,52.939774,16.270811
+24-step redraw,data/1375.png,66.52201,23.776892
+24-step redraw,data/12170.png,72.447014,27.045444
+24-step redraw,data/17939.png,62.74641,18.838573
+24-step redraw,data/14734.png,59.39561,25.72516
+24-step redraw,data/11527.png,68.097115,22.270477
+Redraw with jumps,data/261.png,62.799587,17.80044
+Redraw with jumps,data/12324.png,39.697617,15.603834
+Redraw with jumps,data/14578.png,53.221886,19.934195
+Redraw with jumps,data/18763.png,50.037178,18.351143
+Redraw with jumps,data/21464.png,56.98234,19.153408
+Redraw with jumps,data/19347.png,68.40567,20.835207
+Redraw with jumps,data/17320.png,51.74048,22.032364
+Redraw with jumps,data/719.png,59.306614,17.742012
+Redraw with jumps,data/8754.png,62.139297,24.778008
+Redraw with jumps,data/21310.png,54.515026,19.751406
+Redraw with jumps,data/3543.png,62.296875,18.510738
+Redraw with jumps,data/3787.png,53.336704,28.802298
+Redraw with jumps,data/1376.png,57.86211,24.40718
+Redraw with jumps,data/13506.png,62.663757,21.97009
+Redraw with jumps,data/14416.png,63.973965,20.319347
+Redraw with jumps,data/2781.png,50.45756,19.540663
+Redraw with jumps,data/18532.png,72.22232,16.430622
+Redraw with jumps,data/9028.png,59.729626,15.479133
+Redraw with jumps,data/6456.png,71.276665,18.550259
+Redraw with jumps,data/1438.png,67.63107,25.065363
+Redraw with jumps,data/9485.png,43.465996,22.245007
+Redraw with jumps,data/1004.png,64.8841,15.694887
+Redraw with jumps,data/6953.png,66.84729,31.260202
+Redraw with jumps,data/11709.png,65.47264,24.669884
+Redraw with jumps,data/2412.png,64.478355,20.568676
+Redraw with jumps,data/8447.png,47.558163,24.441025
+Redraw with jumps,data/19537.png,57.15025,21.143734
+Redraw with jumps,data/15184.png,59.600906,25.740316
+Redraw with jumps,data/8491.png,64.92318,24.20842
+Redraw with jumps,data/17196.png,69.40399,25.023758
+Redraw with jumps,data/8928.png,51.854164,16.713638
+Redraw with jumps,data/19427.png,43.274353,15.4454365
+Redraw with jumps,data/11016.png,38.368233,21.16449
+Redraw with jumps,data/17213.png,42.830566,10.637277
+Redraw with jumps,data/18626.png,54.48944,16.942268
+Redraw with jumps,data/17857.png,43.527008,18.711157
+Redraw with jumps,data/12253.png,74.81139,28.207418
+Redraw with jumps,data/8220.png,61.67763,20.699213
+Redraw with jumps,data/17243.png,65.666534,19.673641
+Redraw with jumps,data/13553.png,58.996773,21.051958
+Redraw with jumps,data/13836.png,38.16802,15.981544
+Redraw with jumps,data/12036.png,64.874306,24.024921
+Redraw with jumps,data/2683.png,53.026337,21.751024
+Redraw with jumps,data/1375.png,65.03123,21.235495
+Redraw with jumps,data/12170.png,63.797096,27.156439
+Redraw with jumps,data/17939.png,58.848392,24.872162
+Redraw with jumps,data/14734.png,57.82939,25.556637
+Redraw with jumps,data/11527.png,71.127914,28.156595

@@ -1,0 +1,4 @@
+group,seed,portraits,rgb_mae_median,pooled_chroma_mae_median,signed_edge_mae_median,edge_strength_median
+Teacher resized,359065,64,0.0,0.0,0.0,18.902805
+Spatial decoder,359065,64,39.627155,20.207682,19.143038,8.500022
+Style decoder,359065,64,31.195477,14.587023,18.297832,6.951168

@@ -1,0 +1,4 @@
+group,n,median_rgb_change,median_coarse_rgb_change,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real only,24,0.0,0.0,23,0.05816229432821274,1,0.08386928588151932
+Noisiest-slot mix,24,31.145345052083332,23.025716145833336,10,0.062111567705869675,2,0.1138857826590538
+Two-stage denoising,24,30.940511067708332,22.6124267578125,8,0.06359962373971939,4,0.11568064987659454

@@ -1,0 +1,16 @@
+group,model,n,negative_turn,near_frontal,positive_turn,unresolved
+Held-out drawings,External detector,64,7,54,3,0
+Held-out drawings,Local probe,64,7,53,4,0
+Held-out drawings,Agreement,64,4,49,2,9
+Compact EDM,External detector,64,9,52,3,0
+Compact EDM,Local probe,64,3,55,6,0
+Compact EDM,Agreement,64,3,47,1,13
+Auto-guided EDM,External detector,64,6,54,4,0
+Auto-guided EDM,Local probe,64,5,53,6,0
+Auto-guided EDM,Agreement,64,3,48,2,11
+TWDNEv3 resized,External detector,64,6,18,6,34
+TWDNEv3 resized,Local probe,64,1,62,1,0
+TWDNEv3 resized,Agreement,64,0,18,0,46
+TWDNEv3 cropped,External detector,64,9,22,7,26
+TWDNEv3 cropped,Local probe,64,1,61,2,0
+TWDNEv3 cropped,Agreement,64,0,21,0,43

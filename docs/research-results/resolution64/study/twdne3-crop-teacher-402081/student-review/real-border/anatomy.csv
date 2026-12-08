@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,50,1,1,51,0.035798151046037674,13,0.06694759428501129
+Real-only continuation,64,57,4,3,57,0.050947390496730804,7,0.07014939934015274
+Mixed-data continuation,64,52,3,0,52,0.04698391631245613,9,0.07321207970380783

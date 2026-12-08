@@ -1,0 +1,1 @@
+{"blend_kind": "live", "blend_steps": [27500, 27500], "blend_sources": ["ema", "live"], "blend_weights": [0.75, 0.25], "source_sha256": ["4a3b9e36d8e2133c02b77c00e78aa6c5c6622a9aa83c2f40b93eb412e238e83c"]}

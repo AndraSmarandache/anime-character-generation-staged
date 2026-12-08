@@ -1,0 +1,24 @@
+{
+  "same_starts_and_data": true,
+  "steps": 512,
+  "verified_frozen_generator_tensors": 22,
+  "blind_sample_indices": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "initial_critic_sha256": "1de250d9dcc6f8dda4b22753aeec43a5a9c2e18d51b50b3d79b43e3562dd46de"
+}

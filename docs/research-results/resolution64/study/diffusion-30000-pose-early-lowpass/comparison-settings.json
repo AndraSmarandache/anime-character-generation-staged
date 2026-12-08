@@ -1,0 +1,15 @@
+{
+  "seed": 314041,
+  "training_guides_seed": 314042,
+  "heun_steps": 18,
+  "checkpoint_step": 30000,
+  "landmark_min_sigma": 2.0,
+  "portraits_per_arm": 64,
+  "comparison_seed": 350233,
+  "archive_fields_changed": [
+    "images",
+    "landmark_pool"
+  ],
+  "median_rgb_change": 7.0321044921875,
+  "median_rgb_change_of_block_means": 3.3758952617645264
+}

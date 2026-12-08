@@ -1,0 +1,28 @@
+{
+  "training_seed": 402083,
+  "parent_step": 40000,
+  "steps_per_arm": 512,
+  "matched_end_states": {
+    "rng": true,
+    "torch_rng": true,
+    "accelerator_rng": true
+  },
+  "matched_synthetic_rng": true,
+  "config_differences": [
+    "out",
+    "synthetic_hash",
+    "synthetic_images",
+    "synthetic_per_batch",
+    "synthetic_portraits"
+  ],
+  "teacher_arrays": {
+    "border": {
+      "images": 232,
+      "sha256": "28a304c99974ff49e32e158075d812a70443061d8f4b9145c1d03b0c868af8a7"
+    },
+    "learned": {
+      "images": 232,
+      "sha256": "33809929c5af5bfbc3faa414f3cd78d8e46d8540ab9978410e0d62d93174317a"
+    }
+  }
+}

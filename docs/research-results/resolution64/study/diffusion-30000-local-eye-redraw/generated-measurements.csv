@@ -1,0 +1,9 @@
+source_index,eye,reason,editable_pixels,baseline_edit_mae,jump_edit_mae
+126,left,Faint broken eye boundary under dark fringe,306,30.24663,30.356327
+61,left,Thin uneven iris shape with missing pupil definition,342,27.214718,28.152449
+70,left,Isolated blue sliver where an iris would be visible,255,22.35828,32.9338
+4,right,Interrupted light eye area beneath the glasses rim,378,24.294834,27.353268
+25,left,Dark blotch with an isolated bright crescent,361,31.212355,31.328947
+45,right,Indistinct pupil and narrow outer eye contour,270,22.986588,26.11127
+31,right,Flat near-black iris with a broken rim,288,28.160378,28.444044
+112,left,Small separated dark shape in the eye opening,270,23.857298,30.713032

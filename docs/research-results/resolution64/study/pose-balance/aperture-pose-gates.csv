@@ -1,0 +1,4 @@
+split,screened,strict_proxy,open_near,open_other_angle,below_aperture_gate,invalid_geometry
+test,1653,702,1319,307,20,7
+train,13473,5881,10891,2366,190,26
+val,1660,714,1347,287,22,4

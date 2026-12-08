@@ -1,0 +1,11 @@
+split,group,images,screened,manifest,percent_screened
+train,"Frontal, both open",10891,13469,13647,80.8597520231643
+train,"Frontal, lower aperture",154,13469,13647,1.143366248422303
+train,"Turned, both open",2365,13469,13647,17.558838815056795
+train,"Turned, lower aperture",36,13469,13647,0.2672804217091098
+train,Unreliable geometry,23,13469,13647,0.17076249164748683
+val,"Frontal, both open",1345,1655,1697,81.2688821752266
+val,"Frontal, lower aperture",14,1655,1697,0.8459214501510574
+val,"Turned, both open",286,1655,1697,17.2809667673716
+val,"Turned, lower aperture",7,1655,1697,0.4229607250755287
+val,Unreliable geometry,3,1655,1697,0.18126888217522658

@@ -1,0 +1,3 @@
+group,n,mmd2,precision,recall,density,coverage
+Real-only continuation,64,0.0071243523631996375,0.84375,0.5,1.21875,0.890625
+Noisiest-slot mixture,64,0.03650315056498776,0.40625,0.421875,0.3072916666666667,0.390625

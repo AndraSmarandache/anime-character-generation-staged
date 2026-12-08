@@ -1,0 +1,4 @@
+group,n,median_rgb_change,median_coarse_rgb_change,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real only,24,0.0,0.0,23,0.05816229432821274,1,0.08386928588151932
+Noisiest-slot mix,24,31.145345052083332,23.025716145833336,10,0.062111567705869675,2,0.1138857826590538
+Real-first handoff,24,1.1213785807291667,0.4640706380208333,23,0.06298675388097763,1,0.08109892904758453

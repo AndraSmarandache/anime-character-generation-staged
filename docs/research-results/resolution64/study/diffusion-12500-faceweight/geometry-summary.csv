@@ -1,0 +1,7 @@
+group,pose,n,median_shape_error
+Real validation,Near frontal,104,0.035770223
+Real validation,Other angle,24,0.057856955
+Uniform loss,Near frontal,112,0.06087324
+Uniform loss,Other angle,12,0.074183196
+Landmark-weighted loss,Near frontal,113,0.06067408
+Landmark-weighted loss,Other angle,11,0.07084882

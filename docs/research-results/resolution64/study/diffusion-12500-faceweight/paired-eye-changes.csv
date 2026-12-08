@@ -1,0 +1,3 @@
+metric,eligible_in_both,improved,worsened,exact_mcnemar_p
+chroma_gap,110,1,1,1.0
+aperture_gap,110,0,0,1.0

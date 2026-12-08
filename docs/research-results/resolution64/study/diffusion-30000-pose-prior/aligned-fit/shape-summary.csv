@@ -1,0 +1,10 @@
+group,pose,n,median_abs_yaw,median_shape_error,median_train_distance_px,exact_training_shapes
+Held-out shapes,Left turn,61,0.23753871,0.05757246,2.0167832148416154,0
+Held-out shapes,Near frontal,410,0.07839582,0.034314968,1.6008375779383792,0
+Held-out shapes,Right turn,41,0.2337704,0.054835897,2.085757309940643,0
+Empirical guides,Left turn,59,0.24413544,0.055942476,0.0,59
+Empirical guides,Near frontal,407,0.08255765,0.035163313,0.0,407
+Empirical guides,Right turn,46,0.23876518,0.056323916,0.0,46
+Fitted guides,Left turn,59,0.28477257,0.08986966,2.8911741725535496,0
+Fitted guides,Near frontal,407,0.06999746,0.04842458,2.058812822057083,0
+Fitted guides,Right turn,46,0.24843836,0.080770165,2.5839439458957405,0

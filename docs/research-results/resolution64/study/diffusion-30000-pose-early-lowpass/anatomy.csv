@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,43,2,2,45,0.037205278873443604,17,0.05834405496716499
+Full guide,64,55,1,4,55,0.05000508576631546,9,0.06573121249675751
+Pooled guide (8 px),64,59,2,4,60,0.05431925505399704,4,0.05365368723869324

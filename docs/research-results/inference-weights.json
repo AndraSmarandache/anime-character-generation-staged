@@ -1,0 +1,18 @@
+{
+  "native64_baseline.pt": {
+    "bytes": 1036963,
+    "sha256": "2bbcae923e95cc88b6da481faa0762a8c59902621a88f06545e9d3ee97788a51"
+  },
+  "native64_control.pt": {
+    "bytes": 2231731,
+    "sha256": "68dee2f7fbd90b7149589d1314199dd3ec22c9a344da702efd4e4137792354f2"
+  },
+  "native64_reconstruction.pt": {
+    "bytes": 2232166,
+    "sha256": "552ca626b6f74ba7de45b5b6fd3d5316709a79d0830bbe68ad035b104ca6dc76"
+  },
+  "native64_selected.pt": {
+    "bytes": 2231784,
+    "sha256": "487e01b6c4e61ae3bf89453c3319ec10b0b2841e1a76e3ec9393b7b8115c43a6"
+  }
+}

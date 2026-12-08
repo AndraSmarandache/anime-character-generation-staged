@@ -1,0 +1,15 @@
+{
+  "architecture": "StyleGAN2",
+  "parameters": 24538639,
+  "seed": 254031,
+  "count": 64,
+  "shape": [
+    64,
+    64,
+    64,
+    3
+  ],
+  "rgb_clip_fraction": 0.00034840902662836015,
+  "vendor_revision": "72205ec3bdccae69e6347ed586fbd75a897dab40",
+  "checkpoint_sha256": "646765410ab5d4ab7ccdf77832838a6ab6eafbb1a5c75405a4bb088bff0d9ca8"
+}

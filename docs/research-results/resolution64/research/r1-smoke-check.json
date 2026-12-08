@@ -1,0 +1,11 @@
+{
+  "device": "mps",
+  "synthetic_batch": [
+    2,
+    3,
+    64,
+    64
+  ],
+  "penalty_without_gamma": 2.475843757565599e-05,
+  "finite_parameter_gradients": 11
+}

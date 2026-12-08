@@ -1,0 +1,4 @@
+group,threshold,share_with_blotch,mean_flagged_pixels
+Real calibration,0.8546736240386963,0.2734375,6.2578125
+Real screened validation,0.8546736240386963,0.2578125,5.41796875
+Demo 36k,0.8546736240386963,0.236328125,3.75

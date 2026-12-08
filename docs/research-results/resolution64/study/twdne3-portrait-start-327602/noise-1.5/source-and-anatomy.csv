@@ -1,0 +1,6 @@
+group,n,mean_coarse_rgb_error,visible_pairs,turned_pairs,same_turn_side,eligible_eyes,colour_gaps_over_20,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Synthetic source,24,0.0,18,9,9,9,0,9,0.09699105471372604,9,0.1376558542251587
+Ordinary full schedule,24,68.00003729926215,18,9,7,22,1,22,0.054061971604824066,2,0.056875407695770264
+Short noise-only,24,60.10505845811632,4,2,1,3,0,4,0.09254883229732513,1,0.14010612666606903
+Full portrait start,24,10.036170111762154,4,1,1,2,1,3,0.09219178557395935,2,0.15137973427772522
+Coarse portrait start,24,11.757181803385416,3,0,0,3,1,4,0.0626499131321907,0,

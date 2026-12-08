@@ -1,0 +1,5 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches
+All matched,Full guide,64,3.6623192,0.08774461,44
+All matched,Pooled guide (8 px),64,4.4976196,0.09095288,38
+Turned guide,Full guide,14,4.0803127,0.13144751,12
+Turned guide,Pooled guide (8 px),14,4.6504745,0.16202302,9

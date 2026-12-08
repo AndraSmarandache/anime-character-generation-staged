@@ -1,0 +1,13 @@
+arm,condition,sum,count
+Control,clear native,0,2
+Control,severe early,6,6
+Control,severe late,0,6
+Control,severe native,3,3
+Pretrained,clear native,0,2
+Pretrained,severe early,6,6
+Pretrained,severe late,0,6
+Pretrained,severe native,3,3
+Random,clear native,0,2
+Random,severe early,6,6
+Random,severe late,0,6
+Random,severe native,3,3

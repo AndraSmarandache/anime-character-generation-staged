@@ -1,0 +1,3 @@
+variant,n,mean_difference_vs_interpolation,ci_low,ci_high,improved
+Learned correction,64,-1.7543461109375,-2.6273472491328125,-0.9135086080390631,46
+EDM correction,64,-0.8190601370312501,-2.3205415265468745,0.5810148153281249,31

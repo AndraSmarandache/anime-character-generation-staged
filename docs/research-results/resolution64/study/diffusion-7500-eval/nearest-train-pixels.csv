@@ -1,0 +1,3 @@
+setting,median_rgb_rms_to_nearest_train,min_rgb_rms_to_nearest_train
+Diffusion 7.5k,64.462814,46.849937
+Real validation,60.208275,25.046415

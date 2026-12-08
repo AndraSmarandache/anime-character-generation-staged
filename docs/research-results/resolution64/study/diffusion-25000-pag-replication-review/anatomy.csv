@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,52,2,7,54,0.03400375694036484,10,0.050568126142024994
+Ordinary Heun,64,53,1,3,53,0.05755961686372757,11,0.07498059421777725
+PAG decoder s=0.25,64,53,0,3,53,0.05332271009683609,11,0.07096169143915176

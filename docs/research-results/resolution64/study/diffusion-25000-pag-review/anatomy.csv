@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,51,1,1,51,0.03852904587984085,13,0.06939392536878586
+Ordinary Heun,64,55,4,5,55,0.05127548426389694,8,0.06244507431983948
+Attention guide s=1,64,55,4,5,55,0.05126696825027466,8,0.06251289695501328

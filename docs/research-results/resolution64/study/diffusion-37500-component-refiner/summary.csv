@@ -1,0 +1,3 @@
+identity_weight,valid_crops,edm_roi_mae,refiner_roi_mae,intact_roi_change,generated_median_rgb_change,generated_max_channel_change,blind_ties
+1,96,9.6957426,9.6957159,0.0015214764,0,0,48
+0.05,96,9.6957426,9.6703367,0.42932435,0.067260742,6,48

@@ -1,0 +1,29 @@
+{
+  "checkpoint_sha256": "646765410ab5d4ab7ccdf77832838a6ab6eafbb1a5c75405a4bb088bff0d9ca8",
+  "vendor_revision": "72205ec3bdccae69e6347ed586fbd75a897dab40",
+  "seed": 359041,
+  "batch": 4,
+  "device": "mps",
+  "train_images": 13469,
+  "excluded_paths": [
+    "data/10736.png",
+    "data/1394.png",
+    "data/15246.png",
+    "data/17778.png",
+    "data/4939.png",
+    "data/5384.png",
+    "data/6282.png",
+    "data/6662.png",
+    "data/8118.png"
+  ],
+  "frozen_critic_prefixes": [
+    "fRGB.",
+    "blocks.res 64.",
+    "blocks.res 32."
+  ],
+  "generator_lr": 3e-05,
+  "discriminator_lr": 0.0001,
+  "r1_gamma": 1.0,
+  "r1_every": 16,
+  "ema_halflife_images": 512
+}

@@ -1,0 +1,9 @@
+discriminator,generator,context,real_positive,fake_positive,samples_per_class,auc
+filtered-demod-1000,filtered-demod-1000,separate,497,73,512,0.9811019897460938
+filtered-demod-1000,filtered-demod-1000,mixed,493,219,512,0.9473495483398438
+filtered-demod-1000,reference-002000,separate,497,484,512,0.8769035339355469
+filtered-demod-1000,reference-002000,mixed,494,507,512,0.5305213928222656
+reference-002000,filtered-demod-1000,separate,482,391,512,0.7816123962402344
+reference-002000,filtered-demod-1000,mixed,482,394,512,0.7806243896484375
+reference-002000,reference-002000,separate,482,7,512,0.9901161193847656
+reference-002000,reference-002000,mixed,482,7,512,0.9899978637695312

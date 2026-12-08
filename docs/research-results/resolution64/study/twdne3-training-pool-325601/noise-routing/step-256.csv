@@ -1,0 +1,4 @@
+group,n,median_rgb_mae,median_coarse_rgb_mae,valid_shape_pairs,median_absolute_pose_change
+Real only,64,0.0,0.0,64,0.0
+Fixed-slot mix,64,4.4224853515625,2.853678385416667,64,0.0054293349385261536
+Noisiest-slot mix,64,26.338297526041668,18.693644205729164,64,0.06450406461954117

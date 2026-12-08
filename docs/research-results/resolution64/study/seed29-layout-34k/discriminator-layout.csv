@@ -1,0 +1,5 @@
+setting,weights,decision_unit,images_per_score,scores_per_group,real_positive,fake_positive,auc
+layout-random-34000,live,image,1,512,0.91796875,0.4296875,0.8978309631347656
+layout-random-34000,ema,image,1,512,0.91796875,0.0390625,0.9833831787109375
+layout-pretrained-34000,live,image,1,512,0.9453125,0.33984375,0.939178466796875
+layout-pretrained-34000,ema,image,1,512,0.9453125,0.005859375,0.9988975524902344

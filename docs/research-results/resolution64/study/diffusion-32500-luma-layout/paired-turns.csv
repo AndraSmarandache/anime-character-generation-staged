@@ -1,0 +1,49 @@
+input_index,usable,clear_source_turn,requested_shift,observed_shift,reader,source_index
+0,True,False,0.14395694,-0.058969215,Anime face detector,272
+1,True,True,-0.5992832,-0.035842575,Anime face detector,101
+2,True,False,0.1566911,-0.2877651,Anime face detector,125
+3,True,True,0.61836946,-0.0012355,Anime face detector,23
+4,True,True,-0.5434003,0.1334502,Anime face detector,242
+5,True,False,-0.2927869,-0.046425715,Anime face detector,89
+6,True,True,0.48794746,-0.11443452,Anime face detector,21
+7,True,False,0.010789722,0.17535976,Anime face detector,43
+8,True,False,-0.3726178,-0.36314243,Anime face detector,170
+9,True,False,-0.37302354,0.0010045916,Anime face detector,184
+10,True,False,-0.32404384,0.015378527,Anime face detector,172
+11,True,True,0.4154464,0.008851837,Anime face detector,273
+12,True,False,0.27136928,0.07711873,Anime face detector,79
+13,True,False,0.19270045,0.09255886,Anime face detector,261
+14,True,True,-0.49191812,0.07681628,Anime face detector,83
+15,True,False,0.3540711,0.18098529,Anime face detector,263
+16,False,False,0.6045302,0.30907023,Anime face detector,86
+17,True,False,0.12438125,-0.22006387,Anime face detector,119
+18,True,False,0.0056652967,0.028099537,Anime face detector,220
+19,True,False,0.3950944,-0.06502968,Anime face detector,208
+20,True,False,-0.30074388,0.08706476,Anime face detector,135
+21,True,False,0.28897104,-0.08164727,Anime face detector,155
+22,True,False,-0.1459949,0.07245848,Anime face detector,176
+23,True,False,-0.0062807673,-0.024900496,Anime face detector,160
+0,True,False,0.070277445,-0.059487075,Independent probe,272
+1,True,False,0.024210677,-0.01286526,Independent probe,101
+2,True,False,0.0075865537,-0.34589952,Independent probe,125
+3,True,False,-0.14599627,-0.010300897,Independent probe,23
+4,True,False,0.24020724,0.20647195,Independent probe,242
+5,True,False,-0.12810376,-0.10533482,Independent probe,89
+6,True,False,-0.1295581,-0.11132461,Independent probe,21
+7,True,False,0.16399467,0.20842937,Independent probe,43
+8,True,False,-0.08462067,-0.30020753,Independent probe,170
+9,True,False,-0.22800875,0.14312652,Independent probe,184
+10,True,False,0.02850898,-0.044920098,Independent probe,172
+11,True,False,-0.14381994,-0.00038765185,Independent probe,273
+12,True,False,0.2260294,0.081325434,Independent probe,79
+13,True,False,-0.05867295,0.0003286898,Independent probe,261
+14,True,False,0.025911152,0.07193025,Independent probe,83
+15,True,False,0.24333254,0.16499037,Independent probe,263
+16,True,False,0.20169827,0.1162978,Independent probe,86
+17,True,False,0.0011421805,-0.16826692,Independent probe,119
+18,True,False,0.29433385,0.11254453,Independent probe,220
+19,True,False,-0.14221801,-0.07915715,Independent probe,208
+20,True,False,0.26381382,0.101014264,Independent probe,135
+21,True,False,-0.004487546,-0.050562777,Independent probe,155
+22,True,False,-0.0957859,0.003548555,Independent probe,176
+23,True,False,-0.112599194,-0.088319324,Independent probe,160

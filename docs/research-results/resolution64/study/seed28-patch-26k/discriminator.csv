@@ -1,0 +1,3 @@
+setting,train_mean_logit,val_mean_logit,ema_fake_mean_logit,train_real_positive,val_real_positive,ema_fake_positive,live_fake_positive,auc_val_vs_ema_fake,auc_val_vs_live_fake
+projected-26000,3.817636,3.134832,-3.3054628,0.99609375,0.974609375,0.025390625,0.861328125,0.9978523254394531,0.8825645446777344
+patch-26000,3.1920424,2.5458775,-4.251705,0.9921875,0.951171875,0.0,0.8671875,0.9997787475585938,0.8255767822265625

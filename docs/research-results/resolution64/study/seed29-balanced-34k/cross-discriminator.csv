@@ -1,0 +1,9 @@
+discriminator,generator,context,real_positive,fake_positive,samples_per_class,auc
+projected-34000,projected-34000,separate,309,0,512,0.999542236328125
+projected-34000,projected-34000,mixed,145,0,512,0.9752578735351562
+projected-34000,balanced-34000,separate,309,0,512,0.985565185546875
+projected-34000,balanced-34000,mixed,38,133,512,0.2666358947753906
+balanced-34000,projected-34000,separate,269,405,512,0.358428955078125
+balanced-34000,projected-34000,mixed,318,381,512,0.4616127014160156
+balanced-34000,balanced-34000,separate,269,0,512,0.9940872192382812
+balanced-34000,balanced-34000,mixed,284,0,512,0.9916610717773438

@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,49,1,2,51,0.03149598091840744,12,0.06407817453145981
+Original EMA,64,47,1,4,47,0.05532960966229439,16,0.06638958305120468
+Landmark adapter,64,56,1,5,56,0.05399712920188904,8,0.058745525777339935

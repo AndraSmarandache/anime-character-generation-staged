@@ -1,0 +1,3 @@
+setting,median_image_mean_rgb_range,pct_channels_at_byte_endpoints,median_pair_rgb_mae_vs_ordinary
+Ordinary Heun,41.198,4.009247,0
+Autoguidance w=1.5,72.0282,25.09613,34.47449

@@ -1,0 +1,12 @@
+{
+  "train": 256,
+  "validation": 64,
+  "steps": 512,
+  "seed": 359063,
+  "device": "mps",
+  "style": true,
+  "teacher_sha256": "0bbb5db55f2010bf76f74075f53a9db979a921276faa589731ee9d61c6e77713",
+  "parent_sha256": "1c694d296da4a930519e3949b8f62f94ed31d1b220917b74b263a7ad84de9b13",
+  "edge_weight": 2.0,
+  "batch_seed": 369066
+}

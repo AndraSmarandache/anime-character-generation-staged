@@ -1,0 +1,18 @@
+{
+  "indices": [
+    34
+  ],
+  "strength": [
+    0.25,
+    0.45
+  ],
+  "steps": 24,
+  "size": 1024,
+  "seed": 402101,
+  "device": "mps",
+  "source_seed": 375081,
+  "prompt": "solo, original character, rating: general, close-up, face portrait, anime coloring, clean lineart, simple background, high quality",
+  "negative_prompt": "multiple people, text, watermark, blurry, low quality, worst quality",
+  "scheduler": "EulerDiscreteScheduler",
+  "guidance": 5.0
+}

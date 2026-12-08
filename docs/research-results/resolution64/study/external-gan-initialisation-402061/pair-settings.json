@@ -1,0 +1,37 @@
+{
+  "modes": [
+    "random",
+    "published-generator"
+  ],
+  "shared_settings": {
+    "checkpoint_sha256": "646765410ab5d4ab7ccdf77832838a6ab6eafbb1a5c75405a4bb088bff0d9ca8",
+    "vendor_revision": "72205ec3bdccae69e6347ed586fbd75a897dab40",
+    "seed": 402061,
+    "batch": 4,
+    "device": "mps",
+    "train_images": 13469,
+    "excluded_paths": [
+      "data/10736.png",
+      "data/1394.png",
+      "data/15246.png",
+      "data/17778.png",
+      "data/4939.png",
+      "data/5384.png",
+      "data/6282.png",
+      "data/6662.png",
+      "data/8118.png"
+    ],
+    "initial_critic_sha256": "1de250d9dcc6f8dda4b22753aeec43a5a9c2e18d51b50b3d79b43e3562dd46de",
+    "frozen_critic_prefixes": [],
+    "generator_lr": 3e-05,
+    "discriminator_lr": 0.0001,
+    "r1_gamma": 1.0,
+    "r1_every": 16,
+    "ema_halflife_images": 512
+  },
+  "steps_per_arm": 512,
+  "latent_seed": 402062,
+  "internal_noise_seed": 402063,
+  "identical_validation_paths": true,
+  "validation_count": 64
+}

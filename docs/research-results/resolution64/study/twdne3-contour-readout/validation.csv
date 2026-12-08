@@ -1,0 +1,4 @@
+decoder,held_out,rgb_mae_median,pooled_32px_mae_median
+Initial decoder,64,30.809937,28.075031
+RGB control,64,30.797932,28.457153
+Contour decoder,64,30.565594,27.828655

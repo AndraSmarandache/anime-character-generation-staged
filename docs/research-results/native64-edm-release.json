@@ -1,0 +1,21 @@
+{
+  "resolution": 64,
+  "draw_seed": 375081,
+  "steps": 18,
+  "guidance": 1.15,
+  "device": "cpu",
+  "checkpoints": {
+    "native64-edm.pt": {
+      "step": 37500,
+      "bytes": 39813706,
+      "sha256": "e2af8b508b3d9e560fc0b1ce5d056130385aa389e7362d4a8df54c39e71cc324",
+      "training_checkpoint_sha256": "d343e32171b6fe63db46924b2649e68c5e8b3799b322b70fe0a64e09f161d428"
+    },
+    "native64-edm-guide.pt": {
+      "step": 4096,
+      "bytes": 10077704,
+      "sha256": "4d4dd205e4175a171266f907738a10d4f42e2e2a4e3b1ca1d3e6b0e2ad620ba1",
+      "training_checkpoint_sha256": "a27f27a764c5835ccd1c0aa6fbdb9c461d8b24f54ba292781f5947b55ae9d543"
+    }
+  }
+}

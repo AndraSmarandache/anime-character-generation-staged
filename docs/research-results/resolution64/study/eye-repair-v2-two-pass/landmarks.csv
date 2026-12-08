@@ -1,0 +1,4 @@
+group,median_eye_confidence,share_low_confidence_eyes,median_eye_asymmetry,share_eye_asymmetry_above_0.5
+Real screened validation,0.9136421084403992,0.001953125,0.2047244906425476,0.119140625
+Demo 36k,0.8943376541137695,0.0,0.2790834605693817,0.14453125
+Repaired,0.930413544178009,0.0,0.2471761852502823,0.09375

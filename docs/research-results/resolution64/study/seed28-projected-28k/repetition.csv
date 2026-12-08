@@ -1,0 +1,6 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3
+Real validation,512,130816,0,6
+filtered-demod-28000,512,130816,0,1150
+mix-28000,512,130816,0,1103
+projected-24000,512,130816,0,995
+projected-28000,512,130816,0,1298

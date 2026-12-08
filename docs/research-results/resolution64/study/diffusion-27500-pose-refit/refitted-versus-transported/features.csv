@@ -1,0 +1,3 @@
+group,n,mmd2,precision,recall,density,coverage
+Transported adapter,64,0.008527964714794223,0.90625,0.421875,2.203125,1.0
+Refitted adapter,64,0.007012857689977281,0.90625,0.46875,2.015625,1.0

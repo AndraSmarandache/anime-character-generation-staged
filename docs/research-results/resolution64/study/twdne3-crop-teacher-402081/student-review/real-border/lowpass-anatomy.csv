@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,49,0.05062226206064224,12,0.05955217033624649
+Real-only continuation,64,55,0.05396457761526108,7,0.06787063181400299
+Mixed-data continuation,64,53,0.05314157158136368,4,0.0495133101940155

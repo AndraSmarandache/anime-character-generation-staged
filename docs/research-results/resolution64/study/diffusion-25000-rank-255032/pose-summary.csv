@@ -1,0 +1,9 @@
+group,pose,n,median_shape_error
+Real validation,Near frontal,59,0.035824753
+Real validation,Other angle,5,0.06413179
+Ordinary draw,Near frontal,56,0.053830504
+Ordinary draw,Other angle,7,0.07423918
+Score with diversity,Near frontal,57,0.051283948
+Score with diversity,Other angle,7,0.060203105
+With eye-pair screen,Near frontal,57,0.051283948
+With eye-pair screen,Other angle,7,0.060203105

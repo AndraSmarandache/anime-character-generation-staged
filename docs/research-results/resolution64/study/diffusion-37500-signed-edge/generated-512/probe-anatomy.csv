@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,55,0.02541125938296318,9,0.04954914376139641
+Uniform continuation,64,55,0.027249207720160484,9,0.04165663570165634
+Signed edge continuation,64,55,0.028306210413575172,9,0.04195954650640488

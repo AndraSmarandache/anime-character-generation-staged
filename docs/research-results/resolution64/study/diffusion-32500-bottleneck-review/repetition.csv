@@ -1,0 +1,4 @@
+setting,images,pairs,exact_pixel_duplicates,pairs_dhash_at_most_3,inception_cosine_cutoff,pairs_inception_within_validation_p01,pairs_inception_and_dhash_close
+Real validation,64,2016,0,0,0.16106749913720841,21,0
+Extra 8 px blocks: 0,64,2016,0,0,0.16106749913720841,66,0
+Extra 8 px blocks: 4,64,2016,0,0,0.16106749913720841,66,0

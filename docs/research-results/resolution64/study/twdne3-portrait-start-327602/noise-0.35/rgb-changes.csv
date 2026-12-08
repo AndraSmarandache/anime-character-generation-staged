@@ -1,0 +1,5 @@
+arm,mean_rgb_mae,exact_source_matches
+ordinary,84.2464362250434,0
+control,73.11448160807292,0
+guided,10.022847493489584,0
+coarse,23.721052381727432,0

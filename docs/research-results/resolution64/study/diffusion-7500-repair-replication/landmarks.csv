@@ -1,0 +1,4 @@
+group,median_eye_confidence,share_low_confidence_eyes,median_eye_asymmetry,share_eye_asymmetry_above_0.5,median_eye_colour_difference,share_eye_colour_difference_above_20
+Real screened validation,0.9146453738212585,0.0,0.1780402809381485,0.1015625,4.099832534790039,0.0234375
+Cached portraits,0.8933570384979248,0.0,0.21515889465808868,0.1796875,25.91278076171875,0.6328125
+Repaired,0.9253954291343689,0.0,0.2369845062494278,0.125,6.700571537017822,0.078125

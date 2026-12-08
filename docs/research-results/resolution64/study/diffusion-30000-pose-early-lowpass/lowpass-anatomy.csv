@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,42,0.049116529524326324,15,0.06687138974666595
+Full guide,64,55,0.05160997435450554,6,0.06273527443408966
+Pooled guide (8 px),64,58,0.05747435241937637,2,0.0759425237774849

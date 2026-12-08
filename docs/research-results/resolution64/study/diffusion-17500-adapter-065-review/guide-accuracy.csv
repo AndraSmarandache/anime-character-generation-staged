@@ -1,0 +1,5 @@
+subset,group,n,median_point_error_px,median_absolute_pose_error,turn_side_matches
+All matched,Landmark strength 1,64,2.5489979,0.05383864,49
+All matched,Landmark strength 0.65,64,2.9911413,0.074988976,44
+Turned guide,Landmark strength 1,11,2.970221,0.068689585,11
+Turned guide,Landmark strength 0.65,11,3.4913487,0.09420947,10

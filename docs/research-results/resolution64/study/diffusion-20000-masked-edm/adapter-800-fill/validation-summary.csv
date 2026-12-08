@@ -1,0 +1,5 @@
+group,damaged_eye_mae,remaining_strip_mae
+Context at each step,77.98688,68.61362
+Damaged input,59.9604,0.0
+Final composite,77.75669,70.71159
+Learned context,78.82592,70.06634

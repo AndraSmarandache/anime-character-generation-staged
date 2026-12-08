@@ -1,0 +1,11 @@
+{
+  "updates": 512,
+  "source_step": 30000,
+  "matched_rng_states": {
+    "rng": true,
+    "torch_rng": true,
+    "accelerator_rng": true
+  },
+  "synthetic_slots_per_batch": 1,
+  "batch_size": 12
+}

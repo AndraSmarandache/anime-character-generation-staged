@@ -1,0 +1,4 @@
+group,n,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,44,0.048076558858156204,17,0.05935385078191757
+Ordinary Heun,64,49,0.051677264273166656,8,0.07918073236942291
+Autoguidance w=1.15,64,49,0.04748321324586868,7,0.08355305343866348

@@ -1,0 +1,9 @@
+{
+  "parent_updates": 32500,
+  "fit_updates": 640,
+  "preserved_tensors": 335,
+  "trained_parameters": 40320,
+  "guide_archive_sha256": "850631af57187f7872cc8bd19ba8391ad15c97a04fa071a5709a8939d1a27b5e",
+  "seed": 353041,
+  "guide_channels": 1
+}

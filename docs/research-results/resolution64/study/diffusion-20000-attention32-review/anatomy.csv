@@ -1,0 +1,4 @@
+group,n,open_near_frontal_eyes,eye_colour_gap_over_20,eye_aperture_log_gap_over_0_5,near_frontal_landmarks,near_frontal_shape_error_median,other_angles_landmarks,other_angles_shape_error_median
+Real validation,64,57,1,0,58,0.035208769142627716,6,0.06407817453145981
+Ordinary decoder,64,51,1,5,51,0.05739463120698929,11,0.10394130647182465
+32 px decoder attention,64,51,1,5,51,0.057469286024570465,11,0.10408581793308258

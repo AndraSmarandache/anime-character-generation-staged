@@ -1,0 +1,9 @@
+{
+  "train": 256,
+  "validation": 64,
+  "steps": 640,
+  "seed": 359063,
+  "device": "mps",
+  "style": true,
+  "teacher_sha256": "0bbb5db55f2010bf76f74075f53a9db979a921276faa589731ee9d61c6e77713"
+}

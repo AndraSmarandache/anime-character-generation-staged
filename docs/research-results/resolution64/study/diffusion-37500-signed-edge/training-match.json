@@ -1,0 +1,13 @@
+{
+  "parent_updates": 37500,
+  "parent_sha256": "d343e32171b6fe63db46924b2649e68c5e8b3799b322b70fe0a64e09f161d428",
+  "updates_per_arm": 512,
+  "draws_per_arm": 6144,
+  "screened_training_crops": 13469,
+  "different_training_setting": "signed_edge_weight",
+  "matched_random_streams": {
+    "rng": true,
+    "torch_rng": true,
+    "accelerator_rng": true
+  }
+}

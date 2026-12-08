@@ -1,0 +1,4 @@
+decoder,held_out,rgb_mae_median,pooled_32px_mae_median
+Spatial decoder,64,39.143513,36.636925
+Style decoder,64,30.809937,28.075031
+Style rotated,64,47.57194,44.554607

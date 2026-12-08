@@ -1,0 +1,4 @@
+group,confident_n,median_point_error_px,median_absolute_pose_error
+Original EMA,22,4.987061500549316,0.18181351898238066
+Withheld,22,5.69843864440918,0.19068691786378625
+Landmark guide,22,5.385704278945923,0.18731632735580211

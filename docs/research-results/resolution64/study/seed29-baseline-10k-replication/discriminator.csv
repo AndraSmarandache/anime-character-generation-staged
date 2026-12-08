@@ -1,0 +1,3 @@
+setting,train_mean_logit,val_mean_logit,ema_fake_mean_logit,train_real_positive,val_real_positive,ema_fake_positive,live_fake_positive,auc_val_vs_ema_fake,auc_val_vs_live_fake
+filtered-demod-10000 (seed 28),-0.16041838,-0.20408888,-2.3435779,0.404296875,0.380859375,0.0,0.02734375,0.9874649047851562,0.794830322265625
+filtered-demod-10000 (seed 29),0.95807815,0.8408502,-1.1162956,0.955078125,0.92578125,0.03125,0.892578125,0.9929008483886719,0.69769287109375
