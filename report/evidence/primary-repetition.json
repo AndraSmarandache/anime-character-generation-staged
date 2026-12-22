@@ -1,0 +1,14 @@
+{
+  "before_to_after": {
+    "difference": -0.04288400969795844,
+    "ci95_lower": -0.060755529932497686,
+    "ci95_upper": -0.025012489463419198,
+    "method": "paired latent-seed jackknife"
+  },
+  "control_to_after": {
+    "difference": -0.006034033489678925,
+    "ci95_lower": -0.023067856334668672,
+    "ci95_upper": 0.01099978935531082,
+    "method": "paired latent-seed jackknife"
+  }
+}

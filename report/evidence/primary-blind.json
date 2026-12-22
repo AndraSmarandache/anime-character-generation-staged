@@ -1,0 +1,142 @@
+{
+  "checkpoint_sha256": {
+    "before": "9f6156076212c9afed6ade87b31c5aa119880c759eaf674a3a400f8168ac915b",
+    "after": "6613a268d26abcc02bf7b87c808204ffa0bf46e3a58ce1de4f0aaca81c657d75",
+    "control": "dfc0e6b8a259c8f2a72622c2db963d7b25fcf2f83a20ce2e2abfd9fe93e6b82a"
+  },
+  "fork_step": 24000,
+  "final_step": 28000,
+  "validation_calibration": 797,
+  "reference_clarity_interval": [
+    1.0782297849655151,
+    1.3861950635910034
+  ],
+  "blind_comparisons": [
+    {
+      "first": "before",
+      "second": "after",
+      "n": 160,
+      "first_wins": 61,
+      "second_wins": 47,
+      "equal": 52,
+      "both_usable": 155,
+      "first_usable": 160,
+      "second_usable": 155,
+      "first_mean_abs_yaw": 0.08948202431201935,
+      "second_mean_abs_yaw": 0.11345294862985611,
+      "first_mean_geometry": 0.02531358040869236,
+      "second_mean_geometry": 0.02398098073899746,
+      "geometry_delta_and_ci95": [
+        -0.0013402558397501707,
+        -0.0041365987621247765,
+        0.0013941655197413608
+      ],
+      "similar_yaw_pairs": 82,
+      "similar_yaw_geometry_delta_and_ci95": [
+        -2.3669301299378276e-05,
+        -0.003911050979513675,
+        0.0037451971904374623
+      ],
+      "near_frontal_pairs": 98,
+      "near_frontal_geometry_delta_and_ci95": [
+        -0.0004793673870153725,
+        -0.0032434913096949457,
+        0.0023309227079153054
+      ],
+      "confidence_delta_and_ci95": [
+        -0.013884617947041988,
+        -0.021456577628850938,
+        -0.0065355868195183615
+      ],
+      "clarity_deviation_delta_and_ci95": [
+        -0.009208597322358382,
+        -0.018240399748268722,
+        -0.0022786894365265085
+      ],
+      "near_frontal_open_eyes": 98,
+      "eye_delta_and_ci95": [
+        0.0013079001801088452,
+        -0.0034013431053608657,
+        0.005719148239586491
+      ],
+      "eye_width_delta_and_ci95": [
+        -0.004987936932593584,
+        -0.008668446121737361,
+        -0.001509189300122673
+      ],
+      "eye_aperture_delta_and_ci95": [
+        0.007603736594319344,
+        0.000648155709495768,
+        0.01442819747608155
+      ],
+      "win_fraction_delta_and_ci95": [
+        -0.0875,
+        -0.2125,
+        0.04375
+      ]
+    },
+    {
+      "first": "control",
+      "second": "after",
+      "n": 160,
+      "first_wins": 46,
+      "second_wins": 68,
+      "equal": 46,
+      "both_usable": 154,
+      "first_usable": 159,
+      "second_usable": 155,
+      "first_mean_abs_yaw": 0.10123281925916672,
+      "second_mean_abs_yaw": 0.11345294862985611,
+      "first_mean_geometry": 0.026037542149424553,
+      "second_mean_geometry": 0.02398098073899746,
+      "geometry_delta_and_ci95": [
+        -0.0019595667254179716,
+        -0.0047609729692339895,
+        0.000840492763381915
+      ],
+      "similar_yaw_pairs": 64,
+      "similar_yaw_geometry_delta_and_ci95": [
+        -0.002020268002524972,
+        -0.0061287598218768835,
+        0.0019822321657556974
+      ],
+      "near_frontal_pairs": 91,
+      "near_frontal_geometry_delta_and_ci95": [
+        -0.0032818899489939213,
+        -0.00686235559405759,
+        5.5587594033559994e-05
+      ],
+      "confidence_delta_and_ci95": [
+        0.008318167179822922,
+        -0.0011625613318756221,
+        0.01805992433801293
+      ],
+      "clarity_deviation_delta_and_ci95": [
+        -0.010954824961366728,
+        -0.018388975278224914,
+        -0.004846760008204241
+      ],
+      "near_frontal_open_eyes": 89,
+      "eye_delta_and_ci95": [
+        0.002869530115276575,
+        -0.0012149979069363325,
+        0.00711094767320901
+      ],
+      "eye_width_delta_and_ci95": [
+        -0.00030378688825294375,
+        -0.0036412096756976097,
+        0.0031686578353401235
+      ],
+      "eye_aperture_delta_and_ci95": [
+        0.0060428474098443985,
+        -0.0005731947880121879,
+        0.01251253734808415
+      ],
+      "win_fraction_delta_and_ci95": [
+        0.1375,
+        0.00625,
+        0.26875
+      ]
+    }
+  ]
+}

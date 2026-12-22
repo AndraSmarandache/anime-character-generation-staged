@@ -1,0 +1,4 @@
+split,body or weak face segmentation,content,keep,reviewed exclusion,single-face framing
+test,28,673,964,3,17
+train,230,5388,7863,43,123
+val,30,694,940,14,19

@@ -15,3 +15,8 @@ __pycache__/
 *.pt
 *.pth
 *.safetensors
+/models/
+
+# Locally generated walkthrough and rehearsal PDFs
+/output/pdf/project_walkthrough*.pdf
+/output/pdf/presentation_dialog.pdf

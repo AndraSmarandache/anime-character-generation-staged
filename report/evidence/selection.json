@@ -1,0 +1,10 @@
+{
+  "variant": "contour",
+  "folder": "contour-structure",
+  "weight": 1.9,
+  "updates": 4000,
+  "baseline_step": 24000,
+  "after_step": 28000,
+  "selected_using": "validation only",
+  "rationale": "Lowest matched geometric excess among high-coverage candidates, with lower FID and lower feature near-pair rate than the equal-exposure validation control."
+}

@@ -1,0 +1,30 @@
+{
+  "group_sizes": {
+    "1": 16080,
+    "2": 363,
+    "3": 55,
+    "4": 9,
+    "5": 2,
+    "6": 2
+  },
+  "biggest_example": {
+    "split": "train",
+    "paths": [
+      "data/11158.png",
+      "data/12586.png",
+      "data/12594.png",
+      "data/14602.png",
+      "data/2791.png",
+      "data/6349.png"
+    ]
+  },
+  "zero_distance_example": {
+    "split": "train",
+    "paths": [
+      "data/10351.png",
+      "data/11490.png"
+    ],
+    "distinct_rgb_sha256": true
+  },
+  "zero_distance_groups": 57
+}

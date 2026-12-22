@@ -1,0 +1,4 @@
+model,n,strong_single_face,landmark_measurable,median_geometry_excess,median_eye_excess,median_eye_width_excess,median_eye_aperture_excess
+Test,160,160,160,0.007384629,0.0,0.0,0.0
+GAN,160,160,160,0.021886416,0.00577165,0.0,0.0025091958
+EDM,160,160,158,0.020311087,0.008629739,0.0,0.008305496
