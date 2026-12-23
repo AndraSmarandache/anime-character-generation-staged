@@ -2,7 +2,7 @@
 
 **Deep Learning · Project 28**\
 **Smarandache Andra-Maria · AIAC 1.B**\
-[Faculty-formatted technical report](output/pdf/technical_report.pdf) · [PowerPoint presentation](output/presentation/anime_character_generation_v2.pptx)
+[Faculty-formatted technical report](output/pdf/technical_report.pdf) · [Public project](https://github.com/AndraSmarandache/anime-character-generation-staged) · [Public executed notebook](https://github.com/AndraSmarandache/anime-character-generation-staged/blob/main/notebooks/project_walkthrough.ipynb) · [PowerPoint presentation](output/presentation/anime_character_generation_v4.pptx)
 
 ## 1. What I built
 
@@ -142,3 +142,22 @@ The regularizer helped some parts of facial structure in the controlled GAN fork
 My next experiment would compare a mask for hair-covered regions with a correction for local shadows. I would check whether either change helps the eye measurements while preserving coverage and variety.
 
 [Code overview](README.md) · [Detailed project walkthrough](notebooks/project_walkthrough.ipynb)
+
+
+## Reproduction settings
+
+| Setting | 32 × 32 course GAN | Matched native GAN | Matched EDM |
+| --- | --- | --- | --- |
+| Training seed | 28 | 261216 | 31 |
+| Batch | 32 | 64 | 64 |
+| Updates | 8,000 + 2,000 | 33,500 + 4,000 | Checkpoint at 37,500 |
+| Adam betas | (0, 0.99) | (0, 0.99) | (0.9, 0.999) |
+| Learning rate | G 0.00030, D 0.00025 | G 0.00030, D 0.00025 | 0.0002 |
+| EMA | Decay 0.99 | Half-life cap 10,000 draws | Half-life cap 250,000 draws |
+| Regularization | Feature weight 0.1 | R1 0.1 every 16, ADA initial 0.2 | Dropout 0.1, warmup 1,000 |
+
+The 28k calibration used batch 32, seed 261216 and shuffled epochs. Native continuations multiply both learning rates by 0.7. The contour objective uses weight 1.9, ramps over 1,000 updates and applies every second update. EDM uses noise log-mean −1.2, log-standard deviation 1.2 and sigma data 0.5. Sampling uses 18 solver intervals, rho 7, sigma max 80 and sigma min 0.002 before the final zero endpoint.
+
+The public notebook includes the executed figures and tables. Exact training and evaluation require the screened arrays, cached annotation records and checkpoint or detector assets described in the README.
+
+The archived-input matched evaluator reproduced the recorded metrics, protocol and display grid byte for byte on Apple MPS. [Reproduction guide](report/reproduction.md)
